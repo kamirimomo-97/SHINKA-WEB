@@ -1,6 +1,6 @@
-import {avatarColorPalettes,normalizeAvatar,normalizeAppearance as appearanceDefaults,avatarAsset,avatarModuleFiles} from './avatar-catalog.js?v=0.60.11';
-import {avatarGeometry} from './avatar-geometry.js?v=0.60.11';
-import {avatarFit} from './avatar-fit.js?v=0.60.11';
+import {avatarColorPalettes,normalizeAvatar,normalizeAppearance as appearanceDefaults,avatarAsset,avatarModuleFiles} from './avatar-catalog.js?v=0.60.12';
+import {avatarGeometry} from './avatar-geometry.js?v=0.60.12';
+import {avatarFit} from './avatar-fit.js?v=0.60.12';
 
 export const appearancePalettes=avatarColorPalettes;
 export function normalizeAppearance(avatar={}){return appearanceDefaults(avatar);}

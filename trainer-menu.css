@@ -1,0 +1,24 @@
+/* Approved list drawer, connected to real app actions and the protected Admin host. */
+body>header #trainer-menu-toggle{position:absolute;left:12px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;min-height:44px;padding:10px;border:1px solid #c09cdd55;border-radius:12px;background:#291b39c9;color:#e5cff6;z-index:5}
+#trainer-menu-toggle svg{width:22px;height:22px}body.is-onboarding #trainer-menu-toggle{display:none}
+#trainer-menu-drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(90vw,390px);max-width:390px;height:100dvh;max-height:100dvh;padding:0;border:0;border-right:1px solid #c9a4e75c;border-radius:0;background:linear-gradient(155deg,#2d1b3df5,#130d20 70%),url('assets/world/sanctuary.webp') left top/cover;color:#f4eafc;box-shadow:18px 0 50px #0008;overflow:hidden}
+#trainer-menu-drawer[open]{display:flex;flex-direction:column;animation:trainer-drawer-in .22s ease-out}
+#trainer-menu-drawer::backdrop{background:#07040dc9}
+.trainer-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:calc(18px + env(safe-area-inset-top,0px)) 17px 9px;flex:none}
+.trainer-menu-heading p{font:9px/1.5 'DM Sans',sans-serif;letter-spacing:2.4px;color:#b49bc9;margin:0 0 6px}
+.trainer-menu-heading h2{font:600 29px/1 Georgia,serif;margin:0;color:#f4eafc}
+.trainer-menu-heading>button{width:44px;height:44px;min-height:44px;display:grid;place-items:center;padding:10px;border:1px solid #b994d63b;background:#3823478c;border-radius:12px;color:#e5cff6}
+.trainer-menu-heading svg{width:20px;height:20px}
+.trainer-menu-identity{padding:20px 7px 8px;flex:none}.trainer-menu-identity .rank-banner{width:100%;max-width:none;margin:0}.trainer-menu-identity .avatar-profile{width:100%;max-width:none}.trainer-menu-identity .rank-banner button{min-height:0}
+.trainer-menu-body{overflow:auto;min-height:0;padding:0 17px 10px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#755080 transparent}
+.trainer-menu-overview{display:grid;grid-template-columns:1fr 1fr;padding:11px 0;margin:3px 0 14px;border-top:1px solid #d3b6ee24;border-bottom:1px solid #d3b6ee24}
+.trainer-menu-overview>div{text-align:center}.trainer-menu-overview>div+div{border-left:1px solid #d3b6ee24}.trainer-menu-overview strong{display:block;font:500 17px/1.3 'DM Sans',sans-serif;color:#eadcf5;font-variant-numeric:tabular-nums}.trainer-menu-overview span{display:block;font:9px/1.4 'DM Sans',sans-serif;color:#a891bd;margin-top:4px}
+.trainer-menu-list{display:flex;flex-direction:column;gap:7px}
+#trainer-menu-drawer .trainer-menu-item{display:flex;align-items:center;gap:11px;width:100%;min-height:55px;padding:10px 12px;text-align:left;border:1px solid #b897cf38;border-radius:13px;background:linear-gradient(135deg,#39244980,#21172cdd);color:#f4eafc;text-decoration:none;font-weight:400;box-shadow:inset 0 1px #ffffff0b}
+.trainer-menu-item svg,.trainer-menu-home svg{width:21px;height:21px;flex:none;color:#d5b1ee}.trainer-menu-item>span{min-width:0}.trainer-menu-item strong{display:block;font:500 13px/1.3 'DM Sans',sans-serif}.trainer-menu-item small{display:block;font:10px/1.5 'DM Sans',sans-serif;color:#b39cc4;margin-top:3px}.trainer-menu-chevron{margin-left:auto;color:#a48db8}.trainer-menu-item[aria-current=page]{border-color:#d5adf27d!important;background:linear-gradient(135deg,#754b8880,#382546)!important}
+.trainer-menu-home{display:flex;align-items:center;gap:12px;min-height:46px;margin-top:10px;padding:9px 11px;font:12px/1.4 'DM Sans',sans-serif;color:#c9b0dc}
+.trainer-menu-foot{margin:auto 0 0;padding:13px 15px calc(16px + env(safe-area-inset-bottom,0px));text-align:center;color:#9d82b1;font:10px/1.4 'DM Sans',sans-serif;letter-spacing:1px;flex:none}
+#trainer-menu-drawer button:focus-visible,#trainer-menu-drawer a:focus-visible,#trainer-menu-toggle:focus-visible{outline:2px solid #e3beff;outline-offset:-3px}
+@keyframes trainer-drawer-in{from{transform:translateX(-100%)}to{transform:none}}
+@media(max-height:730px){.trainer-menu-heading{padding-top:calc(10px + env(safe-area-inset-top,0px))}.trainer-menu-heading h2{font-size:25px}.trainer-menu-identity{padding-top:12px;padding-bottom:5px}.trainer-menu-overview{padding:8px 0;margin-bottom:10px}.trainer-menu-list{gap:6px}#trainer-menu-drawer .trainer-menu-item{min-height:48px;padding:7px 11px}.trainer-menu-foot{padding-top:8px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion:reduce){#trainer-menu-drawer[open]{animation:none}}
